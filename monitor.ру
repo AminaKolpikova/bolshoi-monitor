@@ -1,0 +1,7 @@
+print("Большой театр — монитор запускается!")
+
+try:
+    import playwright
+    print("Playwright установлен")
+except ImportError:
+    print("Playwright пока НЕ установлен")
